@@ -30,17 +30,17 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Sticky navbar
-  const handleStickyNavbar = () => {
-    if (window.scrollY > 50) {
-      navbar.classList.add("sticky");
-    } else {
-      navbar.classList.remove("sticky");
-    }
-  };
+  // // Sticky navbar
+  // const handleStickyNavbar = () => {
+  //   if (window.scrollY > 50) {
+  //     navbar.classList.add("sticky");
+  //   } else {
+  //     navbar.classList.remove("sticky");
+  //   }
+  // };
 
-  window.addEventListener("scroll", handleStickyNavbar);
-  handleStickyNavbar();
+  // window.addEventListener("scroll", handleStickyNavbar);
+  // handleStickyNavbar();
 
   // Active nav highlighting with IntersectionObserver
   const observerOptions = {
