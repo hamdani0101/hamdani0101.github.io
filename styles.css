@@ -152,8 +152,8 @@ nav li {
   position: relative;
 }
 
-.nav-list a:hover,
-.nav-list a.active {
+.nav-list a:hover:not(.lets-talk),
+.nav-list a.active:not(.lets-talk) {
   opacity: 1;
   color: var(--color-accent);
 }
